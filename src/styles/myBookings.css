@@ -1,0 +1,370 @@
+
+.my-bookings-page {
+  min-height: 100vh;
+  background: var(--background, #171622);
+  color: #fff;
+}
+
+.my-bookings-container {
+  width: min(1150px, 92%);
+  margin: 0 auto;
+  padding: 65px 0 90px;
+}
+
+/* Header */
+
+.my-bookings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.my-bookings-eyebrow {
+  color: #a99aff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.my-bookings-header h1 {
+  font-size: clamp(30px, 5vw, 42px);
+  margin: 12px 0;
+}
+
+.my-bookings-header p {
+  color: #a7a4b5;
+  font-size: 15px;
+}
+
+.my-bookings-header-icon {
+  width: 75px;
+  height: 75px;
+  display: grid;
+  place-items: center;
+  color: #b7a7ff;
+  background: #29243f;
+  border: 1px solid #494064;
+  border-radius: 20px;
+}
+
+/* Booking Count */
+
+.my-bookings-count {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  margin-bottom: 22px;
+  background: #242232;
+  border: 1px solid #39364a;
+  border-radius: 12px;
+}
+
+.my-bookings-count span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.my-bookings-count span svg {
+  color: #a99aff;
+}
+
+.my-bookings-count strong {
+  color: #b7a7ff;
+  font-size: 14px;
+}
+
+/* Empty State */
+
+.my-bookings-empty {
+  text-align: center;
+  padding: 75px 20px;
+  background: #242232;
+  border: 1px solid #39364a;
+  border-radius: 18px;
+}
+
+.empty-ticket-icon {
+  width: 85px;
+  height: 85px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  background: #302944;
+  color: #b7a7ff;
+}
+
+.my-bookings-empty h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.my-bookings-empty p {
+  max-width: 430px;
+  margin: 0 auto 25px;
+  color: #a7a4b5;
+  line-height: 1.7;
+}
+
+.browse-movies-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  color: white;
+  background: var(--primary, #e51e46);
+  text-decoration: none;
+  border-radius: 9px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.browse-movies-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Booking Card */
+
+.my-bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.booking-card {
+  padding: 23px;
+  background: #242232;
+  border: 1px solid #39364a;
+  border-radius: 15px;
+  transition: border-color 0.25s;
+}
+
+.booking-card:hover {
+  border-color: #7761e8;
+}
+
+.booking-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #39364a;
+}
+
+.booking-card-title {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.booking-status {
+  width: fit-content;
+  padding: 5px 10px;
+  color: #69d6a0;
+  background: rgba(58, 190, 125, 0.12);
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.booking-id {
+  color: #a7a4b5;
+  font-size: 12px;
+}
+
+.booking-card-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.booking-card-total span {
+  color: #a7a4b5;
+  font-size: 12px;
+}
+
+.booking-card-total strong {
+  color: #fff;
+  font-size: 21px;
+}
+
+/* Movie Details */
+
+.booking-card-content {
+  display: flex;
+  gap: 22px;
+  padding: 22px 0;
+}
+
+.booking-movie-poster,
+.booking-poster-placeholder {
+  width: 115px;
+  height: 155px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.booking-poster-placeholder {
+  display: grid;
+  place-items: center;
+  background: #302d40;
+  color: #a99aff;
+}
+
+.booking-movie-details h2 {
+  margin: 3px 0 15px;
+  font-size: 21px;
+}
+
+.booking-detail-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 11px 0;
+  color: #bcb9ca;
+  font-size: 13px;
+}
+
+.booking-detail-row svg {
+  flex-shrink: 0;
+  color: #a99aff;
+}
+
+/* Snacks */
+
+.booking-snacks {
+  padding: 15px 17px;
+  margin-bottom: 18px;
+  background: #302b40;
+  border-radius: 9px;
+}
+
+.booking-snacks strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c2b4ff;
+  font-size: 14px;
+}
+
+.booking-snacks p {
+  margin-top: 9px;
+  color: #c5c1d1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Footer */
+
+.booking-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 17px;
+  border-top: 1px solid #39364a;
+}
+
+.booking-card-footer > span {
+  color: #a7a4b5;
+  font-size: 13px;
+}
+
+.view-ticket-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 16px;
+  color: white;
+  background: #7761e8;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.view-ticket-btn:hover {
+  background: #6550d0;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .my-bookings-container {
+    padding: 40px 0 60px;
+  }
+
+  .my-bookings-header-icon {
+    width: 55px;
+    height: 55px;
+  }
+
+  .my-bookings-header-icon svg {
+    width: 27px;
+  }
+
+  .booking-card {
+    padding: 16px;
+  }
+
+  .booking-card-content {
+    gap: 14px;
+  }
+
+  .booking-movie-poster,
+  .booking-poster-placeholder {
+    width: 85px;
+    height: 125px;
+  }
+
+  .booking-movie-details h2 {
+    font-size: 17px;
+  }
+
+  .booking-detail-row {
+    font-size: 11px;
+    gap: 7px;
+  }
+
+  .booking-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .view-ticket-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .my-bookings-count {
+    padding: 15px;
+  }
+
+  .booking-card-total strong {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .booking-card-content {
+    flex-direction: column;
+  }
+
+  .booking-movie-poster,
+  .booking-poster-placeholder {
+    width: 110px;
+    height: 145px;
+  }
+}

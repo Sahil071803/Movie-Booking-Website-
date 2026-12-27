@@ -1,0 +1,917 @@
+
+/* ===================================
+   SEAT SELECTION PAGE
+=================================== */
+
+.seat-selection-page {
+  min-height: 100vh;
+  padding: 40px 25px 80px;
+  background: var(--background, #171622);
+}
+
+.seat-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* Back Link */
+
+.seat-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #a7a4b5;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.seat-back-link:hover {
+  color: #ffffff;
+  transform: translateX(-4px);
+}
+
+/* Page Heading */
+
+.seat-page-heading {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.seat-section-tag {
+  display: inline-block;
+  color: #e51e46;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.seat-page-heading h1 {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.seat-page-heading p {
+  color: #a7a4b5;
+  font-size: 15px;
+}
+
+/* Movie Information Card */
+
+.seat-movie-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 22px;
+  background: #242232;
+  border: 1px solid #353246;
+  border-radius: 15px;
+  margin-bottom: 45px;
+}
+
+.seat-movie-card img {
+  width: 100px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.seat-movie-info h2 {
+  color: #ffffff;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.seat-movie-info > p {
+  color: #a7a4b5;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.seat-movie-info > span {
+  color: #e51e46;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.seat-booking-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 14px;
+}
+
+.seat-booking-info span {
+  color: #c4c1d0;
+  font-size: 12px;
+}
+
+/* Seat Layout Section */
+
+.seat-layout-section {
+  padding: 35px 25px;
+  background: #201e2d;
+  border: 1px solid #353246;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* Screen */
+
+.screen-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #a7a4b5;
+  margin-bottom: 40px;
+}
+
+.screen-container svg {
+  margin-bottom: 8px;
+  color: #7761e8;
+}
+
+.screen {
+  width: 75%;
+  height: 9px;
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #7761e8,
+    #b3a5ff,
+    #7761e8,
+    transparent
+  );
+  box-shadow: 0 8px 25px rgba(119, 97, 232, 0.35);
+}
+
+.screen-container p {
+  margin-top: 15px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Seat Legend */
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.seat-legend div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c4c1d0;
+  font-size: 13px;
+}
+
+.legend-seat {
+  width: 17px;
+  height: 17px;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.legend-seat.available {
+  background: #343142;
+  border: 1px solid #777286;
+}
+
+.legend-seat.selected {
+  background: #7761e8;
+  border: 1px solid #a99aff;
+}
+
+.legend-seat.booked {
+  background: #e54b62;
+  border: 1px solid #e54b62;
+  opacity: 0.55;
+}
+
+/* Seat Map */
+
+.seat-map {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 16px;
+  min-width: 540px;
+}
+
+.row-label {
+  width: 20px;
+  color: #a7a4b5;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.seats {
+  display: grid;
+  grid-template-columns: repeat(10, 38px);
+  gap: 10px;
+}
+
+/* Individual Seat */
+
+.seat {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px 8px 5px 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Available */
+
+.seat.available {
+  background: #343142;
+  color: #aaa6bd;
+  border: 1px solid #625d75;
+}
+
+.seat.available:hover {
+  background: #7761e8;
+  color: #ffffff;
+  border-color: #a99aff;
+  transform: translateY(-3px);
+}
+
+/* Selected */
+
+.seat.selected {
+  background: #7761e8;
+  color: #ffffff;
+  border: 1px solid #a99aff;
+  box-shadow: 0 0 12px rgba(119, 97, 232, 0.35);
+}
+
+/* Booked */
+
+.seat.booked {
+  background: #873447;
+  color: #e9a0ad;
+  border: 1px solid #873447;
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+/* Booking Summary */
+
+.seat-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 28px;
+  margin-top: 30px;
+  background: #242232;
+  border: 1px solid #353246;
+  border-radius: 15px;
+}
+
+.seat-summary-details {
+  flex: 1;
+}
+
+.seat-summary-details h2 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.seat-summary-details p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  color: #a7a4b5;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.seat-summary-details p strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.seat-total {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 1px solid #403c50;
+}
+
+.seat-total span {
+  color: #a7a4b5;
+  font-size: 15px;
+}
+
+.seat-total strong {
+  color: #ffffff;
+  font-size: 25px;
+}
+
+/* Continue Button */
+
+.seat-continue-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  background: #e51e46;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.seat-continue-btn:hover:not(:disabled) {
+  background: #c91539;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(229, 30, 70, 0.2);
+}
+
+.seat-continue-btn:disabled {
+  background: #514052;
+  color: #a7a4b5;
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Movie Not Found */
+
+.seat-not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: var(--background, #171622);
+  color: #ffffff;
+}
+
+.seat-not-found a {
+  color: #e51e46;
+  text-decoration: none;
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+@media (max-width: 768px) {
+  .seat-selection-page {
+    padding: 30px 15px 60px;
+  }
+
+  .seat-page-heading h1 {
+    font-size: 28px;
+  }
+
+  .seat-movie-card {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .seat-movie-card img {
+    width: 80px;
+    height: 115px;
+  }
+
+  .seat-movie-info h2 {
+    font-size: 18px;
+  }
+
+  .seat-layout-section {
+    padding: 30px 12px;
+  }
+
+  .seat-summary {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .seat-continue-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .seat-page-heading h1 {
+    font-size: 24px;
+  }
+
+  .seat-page-heading p {
+    font-size: 13px;
+  }
+
+  .seat-booking-info {
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .seat-legend {
+    gap: 15px;
+  }
+
+  .seat-legend div {
+    font-size: 11px;
+  }
+
+  .seat-row {
+    gap: 10px;
+  }
+
+  .seats {
+    grid-template-columns: repeat(10, 32px);
+    gap: 6px;
+  }
+
+  .seat {
+    width: 32px;
+    height: 32px;
+  }
+
+  .seat-summary {
+    padding: 20px;
+  }
+
+  .seat-total strong {
+    font-size: 22px;
+  }
+}
+
+
+/* ===================================
+   SEAT CATEGORY PRICING
+=================================== */
+
+.seat-category-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.category-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 110px;
+  padding: 13px 20px;
+  background: #292638;
+  border: 1px solid #403c50;
+  border-radius: 10px;
+}
+
+.category-price span {
+  color: #a7a4b5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.category-price strong {
+  font-size: 19px;
+}
+
+.silver-price strong {
+  color: #c2c5d0;
+}
+
+.gold-price strong {
+  color: #e6b84a;
+}
+
+.premium-price strong {
+  color: #b69aff;
+}
+
+/* ===================================
+   ROW CATEGORY HEADINGS
+=================================== */
+
+.seat-row-category {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  margin: 30px auto 16px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.seat-row-category span:last-child {
+  font-size: 12px;
+  letter-spacing: 0;
+}
+
+.seat-row-category.silver {
+  color: #c2c5d0;
+  background: rgba(194, 197, 208, 0.08);
+  border-left: 3px solid #aeb4c4;
+}
+
+.seat-row-category.gold {
+  color: #e6b84a;
+  background: rgba(230, 184, 74, 0.08);
+  border-left: 3px solid #e6b84a;
+}
+
+.seat-row-category.premium {
+  color: #b69aff;
+  background: rgba(182, 154, 255, 0.08);
+  border-left: 3px solid #b69aff;
+}
+
+/* ===================================
+   CATEGORY SEAT COLORS
+=================================== */
+
+/* Silver Seats */
+
+.seat.silver.available {
+  background: #343d4a;
+  color: #c2c5d0;
+  border-color: #8793a5;
+}
+
+.seat.silver.available:hover {
+  background: #8996a8;
+  color: #ffffff;
+}
+
+/* Gold Seats */
+
+.seat.gold.available {
+  background: #4b4028;
+  color: #e6b84a;
+  border-color: #9b7b35;
+}
+
+.seat.gold.available:hover {
+  background: #a78332;
+  color: #ffffff;
+}
+
+/* Premium Seats */
+
+.seat.premium.available {
+  background: #3c3157;
+  color: #b69aff;
+  border-color: #8065bb;
+}
+
+.seat.premium.available:hover {
+  background: #7761e8;
+  color: #ffffff;
+}
+
+/* Selected Seats - All Categories */
+
+.seat.silver.selected,
+.seat.gold.selected,
+.seat.premium.selected {
+  background: #7761e8;
+  color: #ffffff;
+  border: 1px solid #b69aff;
+  box-shadow: 0 0 12px rgba(119, 97, 232, 0.4);
+}
+
+/* Booked Seats - All Categories */
+
+.seat.silver.booked,
+.seat.gold.booked,
+.seat.premium.booked {
+  background: #873447;
+  color: #e9a0ad;
+  border-color: #873447;
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ===================================
+   RESPONSIVE CATEGORY DESIGN
+=================================== */
+
+@media (max-width: 600px) {
+  .seat-category-legend {
+    gap: 10px;
+  }
+
+  .category-price {
+    min-width: 90px;
+    padding: 11px 13px;
+  }
+
+  .category-price strong {
+    font-size: 16px;
+  }
+
+  .seat-row-category {
+    margin-top: 25px;
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+
+  .seat-row-category span:last-child {
+    font-size: 11px;
+  }
+}
+
+.cinema-3d-container {
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+  background: #171622;
+  border: 1px solid #343244;
+  border-radius: 16px;
+  margin: 25px 0;
+}
+
+.cinema-3d-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+
+/* 3D Cinema Experience */
+
+.seat-3d-heading {
+  text-align: center;
+  margin: 35px 0 20px;
+}
+
+.seat-3d-heading h2 {
+  color: #ffffff;
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.seat-3d-heading p {
+  color: #a7a4b5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.cinema-3d-container {
+  width: 100%;
+  height: 570px;
+  overflow: hidden;
+  background: #171622;
+  border: 1px solid #343244;
+  border-radius: 18px;
+  margin: 25px 0;
+}
+
+.cinema-3d-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+/* Seat Legend */
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.seat-legend > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d5d2df;
+  font-size: 13px;
+}
+
+.legend-seat {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-seat.available {
+  background: #8995a8;
+}
+
+.legend-seat.selected {
+  background: #e51e46;
+}
+
+.legend-seat.booked {
+  background: #292936;
+  border: 1px solid #555;
+}
+
+/* Category Pricing */
+
+.seat-category-legend {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.category-price {
+  min-width: 125px;
+  padding: 13px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-radius: 10px;
+  background: #242232;
+  border: 1px solid #343244;
+}
+
+.category-price span {
+  color: #a7a4b5;
+  font-size: 13px;
+}
+
+.category-price strong {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.silver-price {
+  border-bottom: 3px solid #8995a8;
+}
+
+.gold-price {
+  border-bottom: 3px solid #c99a35;
+}
+
+.premium-price {
+  border-bottom: 3px solid #8065c9;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .cinema-3d-container {
+    height: 430px;
+  }
+
+  .seat-3d-heading h2 {
+    font-size: 23px;
+  }
+
+  .seat-legend {
+    gap: 15px;
+  }
+
+  .seat-category-legend {
+    gap: 10px;
+  }
+
+  .category-price {
+    min-width: 100px;
+    padding: 11px;
+  }
+}
+.cinema-3d-container {
+  width: 100%;
+  height: 570px;
+  overflow: hidden;
+  background: #171622;
+  border: 1px solid #343244;
+  border-radius: 18px;
+  margin: 25px 0;
+}
+
+.cinema-3d-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+
+/* 2D / 3D View Toggle */
+
+.seat-view-toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 30px auto;
+  padding: 6px;
+  width: fit-content;
+  background: #242232;
+  border: 1px solid #343244;
+  border-radius: 12px;
+}
+
+.seat-view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #a7a4b5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.seat-view-btn:hover {
+  color: #ffffff;
+  background: #343244;
+}
+
+.seat-view-btn.active {
+  color: #ffffff;
+  background: #e51e46;
+  box-shadow: 0 4px 15px rgba(229, 30, 70, 0.2);
+}
+
+/* 2D Seat View */
+
+.seat-2d-view {
+  width: 100%;
+  padding: 25px 15px;
+  background: #1d1b29;
+  border: 1px solid #343244;
+  border-radius: 16px;
+  overflow-x: auto;
+}
+
+/* 3D Seat View */
+
+.seat-3d-view {
+  width: 100%;
+}
+
+.seat-3d-instructions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #a7a4b5;
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+/* Responsive Toggle */
+
+@media (max-width: 550px) {
+  .seat-view-toggle {
+    width: 100%;
+  }
+
+  .seat-view-btn {
+    flex: 1;
+    padding: 12px 8px;
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .seat-2d-view {
+    padding: 20px 8px;
+  }
+}

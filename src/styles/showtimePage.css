@@ -1,0 +1,368 @@
+
+/* =================================
+   SHOWTIME PAGE - MAIN LAYOUT
+================================= */
+
+.showtime-page {
+  min-height: 100vh;
+  background: var(--background);
+  padding: 45px 25px 80px;
+}
+
+.showtime-container {
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+/* Back Navigation */
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-link:hover {
+  color: #fff;
+  transform: translateX(-4px);
+}
+
+/* Page Heading */
+
+.showtime-heading {
+  margin: 35px 0 30px;
+}
+
+.section-tag {
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.showtime-heading h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 12px 0;
+  font-weight: 800;
+}
+
+.showtime-heading p {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* Selected Movie Card */
+
+.selected-movie-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: var(--card);
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  margin-bottom: 35px;
+}
+
+.selected-movie-card img {
+  width: 95px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 9px;
+}
+
+.selected-movie-info h2 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.selected-movie-info p {
+  color: var(--purple);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.selected-movie-info span {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+/* Common Section Styling */
+
+.cinema-selector,
+.showtime-date-section,
+.showtime-slots-section {
+  background: var(--card);
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.cinema-selector h2,
+.showtime-date-section h2,
+.showtime-slots-section h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.cinema-selector > p,
+.showtime-slots-section > p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+/* Cinema Cards */
+
+.cinema-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.cinema-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  background: #302e40;
+  border: 1px solid transparent;
+  color: #fff;
+  padding: 18px 14px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.cinema-card:hover {
+  border-color: var(--purple);
+  transform: translateY(-3px);
+}
+
+.cinema-card.active {
+  border-color: var(--purple);
+  background: rgba(119, 97, 232, 0.15);
+}
+
+.cinema-card div {
+  flex: 1;
+}
+
+.cinema-card h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.cinema-card p {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.cinema-card svg:first-child {
+  color: var(--purple);
+  flex-shrink: 0;
+}
+
+/* Date Selection */
+
+.showtime-date-section h2 svg,
+.showtime-slots-section h2 svg {
+  color: var(--purple);
+}
+
+.date-options {
+  display: flex;
+  gap: 13px;
+  margin-top: 22px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.date-option {
+  min-width: 85px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 15px 10px;
+  border-radius: 10px;
+  background: #302e40;
+  color: #fff;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.date-option span {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.date-option strong {
+  font-size: 23px;
+}
+
+.date-option:hover {
+  border-color: var(--purple);
+}
+
+.date-option.active {
+  background: var(--purple);
+  border-color: var(--purple);
+}
+
+.date-option.active span {
+  color: #fff;
+}
+
+/* Showtime Slots */
+
+.showtime-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.showtime-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  padding: 18px 10px;
+  border-radius: 10px;
+  background: #302e40;
+  color: #fff;
+  border: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.showtime-card strong {
+  font-size: 15px;
+}
+
+.showtime-card span {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.showtime-card small {
+  color: #50d6a0;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.showtime-card:hover {
+  border-color: var(--purple);
+  transform: translateY(-3px);
+}
+
+.showtime-card.active {
+  background: rgba(119, 97, 232, 0.18);
+  border-color: var(--purple);
+}
+
+/* Continue Button */
+
+.showtime-continue {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.showtime-continue .primary-btn {
+  border: none;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.showtime-continue .primary-btn:hover {
+  box-shadow: 0 8px 25px rgba(229, 30, 70, 0.25);
+}
+
+/* Movie Not Found */
+
+.showtime-not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #fff;
+}
+
+.showtime-not-found a {
+  color: var(--purple);
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .cinema-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .showtime-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .showtime-page {
+    padding: 30px 15px 55px;
+  }
+
+  .showtime-heading {
+    margin-top: 28px;
+  }
+
+  .showtime-heading h1 {
+    font-size: 29px;
+  }
+
+  .selected-movie-card {
+    padding: 15px;
+    gap: 15px;
+  }
+
+  .selected-movie-card img {
+    width: 75px;
+    height: 105px;
+  }
+
+  .selected-movie-info h2 {
+    font-size: 17px;
+  }
+
+  .cinema-selector,
+  .showtime-date-section,
+  .showtime-slots-section {
+    padding: 20px 15px;
+  }
+
+  .cinema-list {
+    grid-template-columns: 1fr;
+  }
+
+  .showtime-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .showtime-continue {
+    justify-content: stretch;
+  }
+
+  .showtime-continue .primary-btn {
+    width: 100%;
+  }
+}

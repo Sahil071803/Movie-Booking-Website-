@@ -1,0 +1,93 @@
+
+const filmDatabase = [
+  {
+    id: 1,
+    title: "Spider-Man: No Way Home",
+    poster: "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+    backdrop: "https://image.tmdb.org/t/p/original/14QbnygCuTO0vl7CAFmPf1fgZfV.jpg",
+    rating: 8.2,
+    duration: "2h 28m",
+    releaseDate: "December 17, 2021",
+    genre: ["Action", "Adventure", "Sci-Fi"],
+    language: "English",
+    certificate: "UA",
+    director: "Jon Watts",
+    description:
+      "Peter Parker's identity is revealed to the world. Seeking help from Doctor Strange, Peter faces unexpected consequences that change his life forever.",
+    cast: [
+      { name: "Tom Holland", role: "Peter Parker" },
+      { name: "Zendaya", role: "MJ" },
+      { name: "Benedict Cumberbatch", role: "Doctor Strange" },
+      { name: "Willem Dafoe", role: "Green Goblin" },
+    ],
+    trailer: "https://www.youtube.com/embed/JfVOs4VSpmA",
+  },
+  {
+    id: 2,
+    title: "Dune",
+    poster: "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg",
+    backdrop: "https://image.tmdb.org/t/p/original/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+    rating: 8.0,
+    duration: "2h 35m",
+    releaseDate: "October 22, 2021",
+    genre: ["Sci-Fi", "Adventure", "Drama"],
+    language: "English",
+    certificate: "UA",
+    director: "Denis Villeneuve",
+    description:
+      "Paul Atreides travels to the dangerous desert planet Arrakis, where his family's future and the fate of the universe are at stake.",
+    cast: [
+      { name: "Timothée Chalamet", role: "Paul Atreides" },
+      { name: "Zendaya", role: "Chani" },
+      { name: "Rebecca Ferguson", role: "Lady Jessica" },
+      { name: "Oscar Isaac", role: "Duke Leto" },
+    ],
+    trailer: "https://www.youtube.com/embed/n9xhJrPXop4",
+  },
+  {
+    id: 3,
+    title: "The Batman",
+    poster: "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+    backdrop: "https://image.tmdb.org/t/p/original/b0PlSFdDwbyK0cf5RxwDpaOJQvQ.jpg",
+    rating: 7.8,
+    duration: "2h 56m",
+    releaseDate: "March 4, 2022",
+    genre: ["Action", "Crime", "Drama"],
+    language: "English",
+    certificate: "UA",
+    director: "Matt Reeves",
+    description:
+      "Batman investigates a series of mysterious crimes in Gotham City and discovers a dangerous conspiracy connected to the city's powerful figures.",
+    cast: [
+      { name: "Robert Pattinson", role: "Bruce Wayne" },
+      { name: "Zoë Kravitz", role: "Catwoman" },
+      { name: "Paul Dano", role: "The Riddler" },
+      { name: "Jeffrey Wright", role: "James Gordon" },
+    ],
+    trailer: "https://www.youtube.com/embed/mqqft2x_Aa4",
+  },
+  {
+    id: 4,
+    title: "Black Panther",
+    poster: "https://image.tmdb.org/t/p/w500/uxzzxijgPIY7slzFvMotPv8wjKA.jpg",
+    backdrop: "https://image.tmdb.org/t/p/original/6ELJEzQJ3Y45HczvreC3dg0GV5R.jpg",
+    rating: 7.3,
+    duration: "2h 14m",
+    releaseDate: "February 16, 2018",
+    genre: ["Action", "Adventure", "Sci-Fi"],
+    language: "English",
+    certificate: "UA",
+    director: "Ryan Coogler",
+    description:
+      "After the death of his father, T'Challa returns to Wakanda to take his place as king, but a powerful challenger threatens his kingdom.",
+    cast: [
+      { name: "Chadwick Boseman", role: "T'Challa" },
+      { name: "Michael B. Jordan", role: "Erik Killmonger" },
+      { name: "Lupita Nyong'o", role: "Nakia" },
+      { name: "Danai Gurira", role: "Okoye" },
+    ],
+    trailer: "https://www.youtube.com/embed/xjDjIWPwcPU",
+  },
+];
+
+export default filmDatabase;
