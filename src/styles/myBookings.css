@@ -368,3 +368,243 @@
     height: 145px;
   }
 }
+
+
+/* =====================================
+   BOOKING STATISTICS
+===================================== */
+
+.booking-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.booking-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #242232;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+}
+
+.booking-stat-card > svg {
+  color: #a18cff;
+}
+
+.booking-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.booking-stat-card strong {
+  font-size: 23px;
+  color: #ffffff;
+}
+
+.booking-stat-card span {
+  color: #a7a4b5;
+  font-size: 12px;
+}
+
+/* =====================================
+   FILTER TABS
+===================================== */
+
+.booking-filter-section {
+  margin-bottom: 25px;
+}
+
+.booking-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.booking-filter-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border: 1px solid #373448;
+  border-radius: 8px;
+  background: #242232;
+  color: #a7a4b5;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.booking-filter-btn span {
+  padding: 3px 7px;
+  border-radius: 20px;
+  background: #373448;
+  color: #ffffff;
+  font-size: 10px;
+}
+
+.booking-filter-btn:hover,
+.booking-filter-btn.active {
+  background: rgba(119, 97, 232, 0.15);
+  border-color: #7761e8;
+  color: #ffffff;
+}
+
+.booking-filter-btn.active span {
+  background: #7761e8;
+}
+
+/* =====================================
+   BOOKING STATUS
+===================================== */
+
+.booking-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.status-upcoming {
+  color: #69d6a0;
+}
+
+.status-past {
+  color: #a18cff;
+}
+
+.status-cancelled {
+  color: #ff718c;
+}
+
+.booking-cancelled {
+  opacity: 0.78;
+}
+
+.booking-cancelled .booking-movie-poster {
+  filter: grayscale(0.65);
+}
+
+/* =====================================
+   PAYMENT BREAKDOWN
+===================================== */
+
+.booking-payment-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 17px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.booking-payment-breakdown > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: #a7a4b5;
+  font-size: 12px;
+}
+
+.booking-payment-breakdown span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.booking-payment-breakdown strong {
+  color: #ffffff;
+}
+
+.booking-payment-breakdown .booking-discount,
+.booking-payment-breakdown .booking-discount strong {
+  color: #69d6a0;
+}
+
+/* =====================================
+   CARD ACTIONS
+===================================== */
+
+.booking-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cancel-booking-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 11px 15px;
+  border: 1px solid rgba(229, 30, 70, 0.4);
+  border-radius: 8px;
+  background: rgba(229, 30, 70, 0.08);
+  color: #ff718c;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cancel-booking-btn:hover {
+  background: #e51e46;
+  color: #ffffff;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 850px) {
+  .booking-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .booking-stats {
+    gap: 10px;
+  }
+
+  .booking-stat-card {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .booking-stat-card strong {
+    font-size: 19px;
+  }
+
+  .booking-stat-card span {
+    font-size: 10px;
+  }
+
+  .booking-filter-tabs {
+    gap: 7px;
+  }
+
+  .booking-filter-btn {
+    padding: 9px 11px;
+    font-size: 10px;
+  }
+
+  .booking-card-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .booking-card-actions a,
+  .booking-card-actions button {
+    flex: 1;
+  }
+
+  .booking-payment-breakdown > div {
+    font-size: 11px;
+  }
+}

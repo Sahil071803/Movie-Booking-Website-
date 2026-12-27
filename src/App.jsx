@@ -26,10 +26,12 @@ function App() {
     <BrowserRouter>
       <Routes>
 
-        {/* Public Routes */}
+        {/* PUBLIC ROUTES */}
+
         <Route path="/" element={<Home />} />
 
         <Route path="/register" element={<Register />} />
+
         <Route path="/signup" element={<Signup />} />
 
         <Route
@@ -37,9 +39,13 @@ function App() {
           element={<Navigate to="/register" replace />}
         />
 
-        <Route path="/movie/:title" element={<MovieDetails />} />
+        <Route
+          path="/movie/:title"
+          element={<MovieDetails />}
+        />
 
-        {/* Protected Routes */}
+        {/* PROTECTED ROUTES */}
+
         <Route element={<ProtectedRoute />}>
 
           <Route
@@ -67,13 +73,24 @@ function App() {
             element={<BookingConfirmation />}
           />
 
-          <Route path="/profile" element={<Profile />} />
-          <Route path="/settings" element={<Settings />} />
+          <Route
+            path="/profile"
+            element={<Profile />}
+          />
+
+          <Route
+            path="/settings"
+            element={<Settings />}
+          />
 
         </Route>
 
-        {/* Unknown Routes */}
-        <Route path="*" element={<Navigate to="/" replace />} />
+        {/* UNKNOWN ROUTES */}
+
+        <Route
+          path="*"
+          element={<Navigate to="/" replace />}
+        />
 
       </Routes>
     </BrowserRouter>
